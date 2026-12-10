@@ -29,7 +29,7 @@ cards.forEach(card => {
             //on cherche d'abord l'endroit où le resultat s'affichera
             let ajoutpanier=document.getElementById("panier")
             ajoutpanier.innerHTML=count
-        } 
+        }
         
     })
 })
